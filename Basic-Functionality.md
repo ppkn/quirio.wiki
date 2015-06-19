@@ -10,3 +10,6 @@ This encourages a sense of [doing one thing and doing it well](https://en.wikipe
 ###The answer
 **What will the user input?** Given a list of subjects, they will pick one they are interested in.  
 **What does the app output?** It will give the user a list of free learning resources for that subject.
+
+##Related Milestones
+* [Basic Learning Materials](https://github.com/dpipkin/quirio/milestones/Basic%20Learning%20Materials)
