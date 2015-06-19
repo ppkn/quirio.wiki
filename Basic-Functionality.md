@@ -1,6 +1,7 @@
 ##What does the **quirio** do?
 
 To understand an application it is helpful to keep two things in mind:  
+
 1. What will the user input?  
 2. What does the app output?  
 
